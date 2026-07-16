@@ -1,0 +1,17 @@
+# Environment variables (contains private keys)
+.env
+
+# Virtual environment folder
+.venv/
+venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db

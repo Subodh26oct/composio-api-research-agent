@@ -1,0 +1,278 @@
+{
+  "metadata": {
+    "total_apps": 100,
+    "total_categories": 10
+  },
+  "overall_stats": {
+    "auth_distribution": {
+      "oauth2": {
+        "count": 57,
+        "percentage": 57.0
+      },
+      "api key": {
+        "count": 57,
+        "percentage": 57.0
+      },
+      "token": {
+        "count": 29,
+        "percentage": 29.0
+      },
+      "basic": {
+        "count": 6,
+        "percentage": 6.0
+      },
+      "other": {
+        "count": 3,
+        "percentage": 3.0
+      }
+    },
+    "access_type_distribution": {
+      "gated": {
+        "count": 25,
+        "percentage": 25.0
+      },
+      "self-serve": {
+        "count": 75,
+        "percentage": 75.0
+      }
+    },
+    "verdict_distribution": {
+      "yes": {
+        "count": 77,
+        "percentage": 77.0
+      },
+      "no": {
+        "count": 23,
+        "percentage": 23.0
+      }
+    },
+    "blockers_distribution": {
+      "Partner/Sales Gate": {
+        "count": 9,
+        "percentage_of_blocked": 39.1
+      },
+      "Paid Tier Required": {
+        "count": 11,
+        "percentage_of_blocked": 47.8
+      },
+      "No Public Standalone API": {
+        "count": 1,
+        "percentage_of_blocked": 4.3
+      },
+      "Private Beta / Waitlist": {
+        "count": 2,
+        "percentage_of_blocked": 8.7
+      }
+    }
+  },
+  "category_breakdown": {
+    "counts": {
+      "CRM and Sales": 10,
+      "Support and Helpdesk": 10,
+      "Communications and Messaging": 10,
+      "Marketing, Ads, Email and Social": 10,
+      "Ecommerce": 10,
+      "Data, SEO and Scraping": 10,
+      "Developer, Infra and Data platforms": 10,
+      "Productivity and Project Management": 10,
+      "Finance and Fintech": 10,
+      "AI, Research and Media-native": 10
+    },
+    "access": {
+      "CRM and Sales": {
+        "self-serve": 8,
+        "gated": 2
+      },
+      "Support and Helpdesk": {
+        "self-serve": 8,
+        "gated": 2
+      },
+      "Communications and Messaging": {
+        "self-serve": 10,
+        "gated": 0
+      },
+      "Marketing, Ads, Email and Social": {
+        "self-serve": 7,
+        "gated": 3
+      },
+      "Ecommerce": {
+        "self-serve": 7,
+        "gated": 3
+      },
+      "Data, SEO and Scraping": {
+        "self-serve": 7,
+        "gated": 3
+      },
+      "Developer, Infra and Data platforms": {
+        "self-serve": 10,
+        "gated": 0
+      },
+      "Productivity and Project Management": {
+        "self-serve": 10,
+        "gated": 0
+      },
+      "Finance and Fintech": {
+        "self-serve": 5,
+        "gated": 5
+      },
+      "AI, Research and Media-native": {
+        "self-serve": 3,
+        "gated": 7
+      }
+    },
+    "verdict": {
+      "CRM and Sales": {
+        "yes": 9,
+        "no": 1
+      },
+      "Support and Helpdesk": {
+        "yes": 8,
+        "no": 2
+      },
+      "Communications and Messaging": {
+        "yes": 10,
+        "no": 0
+      },
+      "Marketing, Ads, Email and Social": {
+        "yes": 8,
+        "no": 2
+      },
+      "Ecommerce": {
+        "yes": 7,
+        "no": 3
+      },
+      "Data, SEO and Scraping": {
+        "yes": 7,
+        "no": 3
+      },
+      "Developer, Infra and Data platforms": {
+        "yes": 10,
+        "no": 0
+      },
+      "Productivity and Project Management": {
+        "yes": 10,
+        "no": 0
+      },
+      "Finance and Fintech": {
+        "yes": 5,
+        "no": 5
+      },
+      "AI, Research and Media-native": {
+        "yes": 3,
+        "no": 7
+      }
+    }
+  },
+  "segmentation": {
+    "easy_wins": {
+      "count": 75,
+      "apps": [
+        "Aircall",
+        "Airtable",
+        "Apify",
+        "Asana",
+        "Attio",
+        "BigCommerce",
+        "Binance",
+        "Bright Data",
+        "Clay",
+        "ClickUp",
+        "Close",
+        "Cloudflare",
+        "Coda",
+        "Copper",
+        "DataForSEO",
+        "Datadog",
+        "Discord",
+        "Ecwid",
+        "Firecrawl",
+        "Freshdesk",
+        "Front",
+        "GitHub",
+        "Gorgias",
+        "Gumroad",
+        "Harvest",
+        "Help Scout",
+        "HubSpot",
+        "Intercom",
+        "Jira",
+        "Klaviyo",
+        "Lark (Larksuite)",
+        "Linear",
+        "LiveAgent",
+        "Magento (Adobe Commerce)",
+        "Mailchimp",
+        "Mermaid CLI",
+        "Meta Ads",
+        "Monday.com",
+        "MongoDB Atlas",
+        "MrScraper",
+        "Neo4j",
+        "Netlify",
+        "Notion",
+        "Pinterest",
+        "Pipedrive",
+        "Plaid",
+        "Plain",
+        "Podio",
+        "Pumble",
+        "QuickBooks",
+        "Reducto",
+        "SendGrid",
+        "Sentry",
+        "Sherlock",
+        "Shopify",
+        "Slack",
+        "Smartsheet",
+        "Snowflake",
+        "Stripe",
+        "Supabase",
+        "Telegram",
+        "Threads (Meta)",
+        "Twenty",
+        "Twilio",
+        "Vercel",
+        "Vonage",
+        "WhatsApp Business",
+        "WooCommerce",
+        "Xero",
+        "YouTube Transcript",
+        "Zendesk",
+        "Zoho CRM",
+        "Zoho Cliq",
+        "fanbasis",
+        "systeme.io"
+      ]
+    },
+    "outreach_needed": {
+      "count": 25,
+      "apps": [
+        "Ahrefs",
+        "Amazon Selling Partner",
+        "Brex",
+        "Consensus",
+        "DealCloud",
+        "Devin",
+        "Fathom",
+        "Gladly",
+        "GoHighLevel",
+        "Google Ads",
+        "Grain",
+        "LinkedIn Ads",
+        "NotebookLM",
+        "Otter AI",
+        "Paygent Connect",
+        "PitchBook",
+        "Pylon",
+        "Ramp",
+        "SE Ranking",
+        "Salesforce",
+        "Salesforce Commerce Cloud",
+        "Squarespace",
+        "Waterfall.io",
+        "higgsfield",
+        "iPayX"
+      ]
+    }
+  }
+}
