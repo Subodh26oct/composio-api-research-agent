@@ -162,10 +162,22 @@ Includes a built-in `.env` parser requiring no third-party libraries, loading co
 
 ## 📸 Demo & Screenshots
 
-### 🖥️ Interactive Case Study Dashboard
+### 🖥️ Full Interactive Case Study Dashboard
 The fully compiled dashboard features category-wise sorting, instant search, metric cards, and responsive Chart.js data visualizations:
 
-![Dashboard Preview](screenshots/dashboard_preview.png)
+<p align="center">
+  <img src="screenshots/dashboard_preview.png" alt="Dashboard Preview" width="80%">
+</p>
+
+### 📊 Section-by-Section Preview
+
+| Dashboard Header & Stats | Key Patterns & Strategic Insights |
+| :---: | :---: |
+| <img src="screenshots/stats_preview.jpeg" alt="Stats Preview" width="100%"> | <img src="screenshots/insights_preview.jpeg" alt="Insights Preview" width="100%"> |
+
+| Agentic Workflow Pipeline | Interactive 100-App Matrix |
+| :---: | :---: |
+| <img src="screenshots/agent_preview.jpeg" alt="Agent Preview" width="100%"> | <img src="screenshots/matrix_preview.jpeg" alt="Matrix Preview" width="100%"> |
 
 ---
 
